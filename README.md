@@ -34,7 +34,6 @@ Para fins educacionais, recomenda-se seguir a ordem numérica dos notebooks.
 ## Modelo e resultados
 
 O treinamento foi monitorado utilizando o Weights & Biases (W&B), acompanhando a evolução da função de perda, perplexidade e taxa de aprendizado.
-
 O modelo foi treinado durante 10 épocas, com early stopping para evitar o prolongamento do treinamento sem melhorias na validação.
 
 <p align="center">
